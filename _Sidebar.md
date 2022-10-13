@@ -16,11 +16,6 @@
 
 ***
 
-#### Seguimiento y Control
-
-* [Seguimiento y Control](seguiminto-y-control)
-
-***
 #### Estimación y planeación
 * [Estimación y planeación](estimacion-y-planeacion)
 
