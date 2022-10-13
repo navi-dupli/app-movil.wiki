@@ -20,5 +20,5 @@
 * [Estimación y planeación](estimacion-y-planeacion)
 
 ***
-#### Identificación de riesgos
-* [Identificación de riesgos](identificacion-de-riesgos)
+#### Seguimiento y control
+* [Seguimiento y control](seguimiento-control)
