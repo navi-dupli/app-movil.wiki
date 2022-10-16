@@ -1,24 +1,19 @@
 # The Software Design Company
 
-#### Visión del Proyecto
-* [Visión del Proyecto](Visión-del-proyecto)
+#### Inception
+* [Historias de usuario](Historias-de-usuario)
+* [Prototipo navegable](Prototipo-navegable)
 
 ***
 
-#### Requerimientos
-
-* [Flujo de trabajo](Flujo-de-trabajo)
+#### Sprint 1
 
 ***
 
-#### Arquitectura del Sistema
-* [Arquitectura del Sistema](arquitectura-del-sistema)
+#### Sprint 2
 
 ***
 
-#### Estimación y planeación
-* [Estimación y planeación](estimacion-y-planeacion)
+#### Sprint 3
 
 ***
-#### Seguimiento y control
-* [Seguimiento y control](seguimiento-control)
