@@ -3,6 +3,7 @@
 #### Inception
 * [Historias de usuario](Historias-de-usuario)
 * [Prototipo navegable](Prototipo-navegable)
+* [Seguimiento y control](Seguimiento-y-control)
 
 ***
 
