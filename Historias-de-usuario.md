@@ -1,0 +1,20 @@
+### Historias de usuario 
+
+
+| Identificador | Nombre                        | Descripción                                                                                                                                                                                                                         |
+|---------------|-------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [H001](H001)  | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que mas me interesen                                                                                      |
+| [H002](H002)  | Consultar información detallada de un álbum                 | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él  |
+| [H003](H003)  | Consultar el listado de artistas                | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan                                                                                | 
+| [H004](H004)  | Consultar la información detallada de un artista              | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él                                                                                  | 
+| [H005](H005)  | Consultar listado de coleccionistas            | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese                                                                          | 
+| [H006](H006)  | Consultar la información detallada de coleccionista              | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales                                                                            | 
+| [H007](H007)  | Crear un álbum   | Como coleccionista quiero agregar un álbum al listado                                                      | 
+| [H008](H008)  | Asociar tracks con un álbum            | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo                                                                               | 
+| [H009](H009)  | Comentar un álbum           | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión                                                                                                                                 |
+| [H010](H010)  | Agregar artistas favoritos              | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales                                                                                              | 
+| [H011](H011)  | Agregar álbum a coleccionista            | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo                                                                                                                         | 
+| [H012](H012)  | Agregar músicos a una banda             | Como coleccionista quiero agregar músicos a una banda para actualizar su información.                                                                                       | 
+| [H013](H013)  | Crear premios               | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas                                                                                                                                       | 
+| [H014](H014)  | Agregar un premio a un artista              | Como coleccionista quiero agregar un premio a un artista para actualizar su información                                                                                | 
+| [H015](H015)  | Agregar un álbum a un artista              | Como coleccionista quiero agregar un álbum a un artista para actualizar su información                                                                                 | 
