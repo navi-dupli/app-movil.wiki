@@ -5,3 +5,5 @@
 *  [Acta](https://docs.google.com/document/d/1NYqkTX4r55Y2ncBIkNTV8p7rBJ_K59kwA0PT9OzJYec/edit)
 
 ## Semana 2
+
+* [Cálculo de la velocidad](https://docs.google.com/spreadsheets/d/1mifUEklnjAicqP9lDdV3ZgzrNtE44eGq/edit?usp=sharing&ouid=116245873850543690682&rtpof=true&sd=true)
