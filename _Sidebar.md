@@ -1,7 +1,7 @@
 # The Software Design Company
 
 #### Inception
-* [Historias de usuario](Historias-de-usuario)
+* [Backlog de producto](Historias-de-usuario)
 * [Prototipo navegable](Prototipo-navegable)
 * [Seguimiento y control](Seguimiento-y-control)
 
