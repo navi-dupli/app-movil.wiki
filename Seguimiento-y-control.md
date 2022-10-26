@@ -9,3 +9,7 @@
 * [Cálculo de la velocidad](https://docs.google.com/spreadsheets/d/1mifUEklnjAicqP9lDdV3ZgzrNtE44eGq/edit?usp=sharing&ouid=116245873850543690682&rtpof=true&sd=true)
 
 * [Acta](https://docs.google.com/document/d/1cLUcOwtJLp012keotBMT2yVmtWpIWS5JLGpEtDGtxes/edit#heading=h.wn1anxh5thbb)
+
+## Semana 2
+
+* [Acta](https://docs.google.com/document/d/1g7o9c6co8rNxLsmuGNDmawEl6YBQ2-o7k9TwUz62B70/edit?usp=sharing)
