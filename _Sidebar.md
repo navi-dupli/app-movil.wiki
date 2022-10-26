@@ -4,6 +4,7 @@
 * [Backlog de producto](Historias-de-usuario)
 * [Prototipo navegable](Prototipo-navegable)
 * [Seguimiento y control](Seguimiento-y-control)
+* [Retrospectiva](Retrospectiva)
 
 ***
 
