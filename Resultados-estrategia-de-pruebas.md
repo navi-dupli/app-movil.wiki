@@ -1,0 +1,1 @@
+[Detalle de resultado de pruebas E2E](https://htmlpreview.github.io/?https://github.com/navi-dupli/app-movil/blob/release/sprint_1/result_test/Test%20Results%20-%20All_Tests.html)
