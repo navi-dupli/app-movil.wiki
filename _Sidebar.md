@@ -8,16 +8,16 @@
 
 ***
 
-#### Sprint 1
-* [Estrategia de pruebas](Estrategia-de-pruebas-sprint-1)
-* [Diseño arquitectónico](Diseño-arquitectónico-sprint-1)
-* [Resultados estrategia de pruebas](Resultados-estrategia-de-pruebas)
-* [Seguimiento y control](Seguimiento-y-control-sprint-1)
-* [APK generada](https://github.com/navi-dupli/app-movil/releases/download/1.1.1/Vinilos.apk)
+#### Sprint 2
+* [Estrategia de pruebas](Estrategia-de-pruebas-sprint-2)
+* [Diseño arquitectónico](Diseño-arquitectónico-sprint-2)
+* [Resultados estrategia de pruebas](Resultados-estrategia-de-pruebas-sprint-2)
+* [Seguimiento y control](Seguimiento-y-control-sprint-2)
+* [APK generada]()
 
 ***
 
-#### Sprint 2
+
 
 ***
 
