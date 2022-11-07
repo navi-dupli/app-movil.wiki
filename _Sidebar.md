@@ -13,7 +13,7 @@
 * [Diseño arquitectónico](Diseño-arquitectónico-sprint-1)
 * [Resultados estrategia de pruebas](Resultados-estrategia-de-pruebas)
 * [Seguimiento y control](Seguimiento-y-control-sprint-1)
-* [APK generada]()
+* [APK generada](https://github.com/navi-dupli/app-movil/releases/download/1.1.1/Vinilos.apk)
 
 ***
 
