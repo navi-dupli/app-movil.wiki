@@ -18,6 +18,9 @@
 ***
 
 #### Sprint 2
+* [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
+* [Reflexión estimación Sprint 1](Reflexión-estimación-Sprint-1)
+* [Velocidad Sprint 1](Velocidad-Sprint-1)
 * [Estrategia de pruebas](Estrategia-de-pruebas-sprint-2)
 * [Diseño arquitectónico](Diseño-arquitectónico-sprint-2)
 * [Resultados estrategia de pruebas](Resultados-estrategia-de-pruebas-sprint-2)
