@@ -23,6 +23,7 @@
 * [Velocidad Sprint 1](Velocidad-Sprint-1)
 * [Estrategia de pruebas](Estrategia-de-pruebas-sprint-2)
 * [Diseño arquitectónico](Diseño-arquitectónico-sprint-2)
+* [Micro-optimizaciones](Micro-optimizaciones)
 * [Resultados estrategia de pruebas](Resultados-estrategia-de-pruebas-sprint-2)
 * [Seguimiento y control](Seguimiento-y-control-sprint-2)
 * [APK generada]()
