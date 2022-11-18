@@ -30,5 +30,13 @@
 ***
 
 #### Sprint 3
+* [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
+* [Reflexión estimación Sprint 2](Reflexión-estimación-Sprint-2)
+* [Velocidad Sprint 2](Velocidad-Sprint-2)
+* [Estrategia de pruebas](Estrategia-de-pruebas-sprint-3)
+* [Diseño arquitectónico](Diseño-arquitectónico-sprint-3)
+* [Resultados estrategia de pruebas](Resultados-estrategia-de-pruebas-sprint-3)
+* [Seguimiento y control](Seguimiento-y-control-sprint-3)
+* [APK generada]()
 
 ***
