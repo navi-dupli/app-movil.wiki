@@ -1,6 +1,7 @@
 # Reporte de resultados de pruebas
 
-[Reporte.pdf](https://github.com/navi-dupli/app-movil/files/10047794/Informe.de.pruebas.sprint.2.-.Documentos.de.Google.pdf)
+[Reporte](https://github.com/navi-dupli/app-movil/files/10047796/Informe.de.pruebas.sprint.2.-.Documentos.de.Google.pdf)
+
 
 # Evidencias 
 
