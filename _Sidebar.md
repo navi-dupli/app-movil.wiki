@@ -26,6 +26,7 @@
 * [Micro-optimizaciones](Micro-optimizaciones)
 * [Resultados estrategia de pruebas](Resultados-estrategia-de-pruebas-sprint-2)
 * [Seguimiento y control](Seguimiento-y-control-sprint-2)
+* [Perfilamiento](Perfilamiento)
 * [APK generada]()
 
 ***
