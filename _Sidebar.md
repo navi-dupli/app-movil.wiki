@@ -27,7 +27,7 @@
 * [Resultados estrategia de pruebas](Resultados-estrategia-de-pruebas-sprint-2)
 * [Seguimiento y control](Seguimiento-y-control-sprint-2)
 * [Perfilamiento](Perfilamiento)
-* [APK generada]()
+* [APK generada](https://github.com/navi-dupli/app-movil/releases/download/2.0.0/Vinilos.apk)
 
 ***
 
