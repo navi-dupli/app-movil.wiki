@@ -8,7 +8,7 @@ Puntos desarrollados: **18**
 
 ### Conclusiones
 
-- La experiencia permite que la velocidad del equipo aumente de manera significativa permitiendo que se cumpla con los requerimientos.
+- La experiencia adquirida en los Sprint anteriores permite que la velocidad del equipo aumente de manera significativa permitiendo que se cumpla con los objetivos planteados en el Sprint.
 - La planeación optima de los Sprints permitió que la velocidad tuviera un aumento y permitiera cumplir con las metas establecidas. 
 
 
