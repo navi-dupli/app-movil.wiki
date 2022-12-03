@@ -1,4 +1,5 @@
 ## Reporte
+[Perfilamiento Sprint 3.pdf](https://github.com/navi-dupli/app-movil/files/10145399/Perfilamiento.Sprint.3.pdf)
 
 #### Opcional Drive
 [Reporte](https://docs.google.com/document/d/1UoG4cSzGwPuIZQVXCGO2rhamlwl456p8hQoeXr76c5I/edit?usp=sharing)
