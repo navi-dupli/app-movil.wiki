@@ -1,7 +1,5 @@
 ## Reporte
-
-[Reporte accesibilidad.pdf](https://github.com/navi-dupli/app-movil/files/10137987/Reporte.accesibilidad.pdf)
-
+[Reporte.accesibilidad.pdf](https://github.com/navi-dupli/app-movil/files/10145395/Reporte.accesibilidad.pdf)
 
 #### Opcional drive
 
