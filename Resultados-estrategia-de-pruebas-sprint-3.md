@@ -1,5 +1,5 @@
 ## Resultados
-- [Informe de pruebas sprint 3.pdf](https://github.com/navi-dupli/app-movil/files/10145411/Informe.de.pruebas.sprint.3.-.Documentos.de.Google.pdf)
+- [Informe de pruebas sprint 3.pdf](https://github.com/navi-dupli/app-movil/files/10145498/Informe.de.pruebas.sprint.3.pdf)
 - [Evidencias Manuales Parte 1.pdf](https://github.com/navi-dupli/app-movil/files/10145434/Evidencias.Manuales.Parte.1.pdf)
 - [Evidencias Manuales Parte 2.pdf](https://github.com/navi-dupli/app-movil/files/10145437/Evidencias.Manuales.Parte.2.pdf)
 
